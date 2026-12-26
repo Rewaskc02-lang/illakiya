@@ -24,11 +24,12 @@ cd core-rust
 cargo fmt --all -- --check
 cargo clippy --all-targets -- -D warnings
 cargo test --all-targets
+cargo check --release
 ```
 
 ## Android
 
-Read the [Android settings guide](docs/ANDROID_SETTINGS_GUIDE.md) for the keyboard and settings structure. The [scripts directory](scripts/) contains the APK build and binding-generation scripts. Check the prerequisites in those scripts before running them.
+Read the [Android settings guide](docs/ANDROID_SETTINGS_GUIDE.md) for the keyboard and settings structure. The [scripts directory](scripts/) contains [`scripts/build-apk.sh`](scripts/build-apk.sh) for the APK and [`scripts/generate-bindings.sh`](scripts/generate-bindings.sh) for the UniFFI Kotlin bindings. Check the prerequisites in those scripts before running them.
 
 ## Tamil text
 
